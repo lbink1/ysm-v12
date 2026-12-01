@@ -423,7 +423,7 @@ public class BodyLogicHandler {
                 String anim = stand.getPersistentData().getString("YsmStandAnim");
                 if (anim.isEmpty()) anim = "idle";
                 int frame = stand.getPersistentData().getInt("YsmStandFrame");
-                PacketDistributor.sendToPlayer(serverPlayer, new OpenArmorStandPosePayload(stand.getId(), modelId, texId, anim, frame, stand.getYRot()));
+                PacketDistributor.sendToPlayer(serverPlayer,new OpenArmorStandPosePayload(stand.getId(), anim, frame, stand.getYRot()));
                 return true;
             }
         }
